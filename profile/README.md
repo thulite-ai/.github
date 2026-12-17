@@ -12,7 +12,7 @@ Zero-dependency, fail-closed Rust systems and AI-security tools, built in Canada
 | [**redeye**](https://github.com/thulite-ai/redeye) | `v0.2.1` | AI firewall | Local zero-dependency firewall for MCP servers, coding-agent hooks (Claude Code, Codex, Cursor), and CLI pipes, with Apache-2.0 Q8 encoders on [Hugging Face](https://huggingface.co/thulite) and BLAKE3 hash-chained audits. |
 | [**scopedrift**](https://github.com/thulite-ai/scopedrift) | `v0.1.0` | MCP & A2A verification | Deterministic MCP 2026-07-28 and A2A Agent Card diff engine, allow-list widening witnesses, monotonic attenuation checker, live stdio/HTTP probe, OpenSSH lockfiles, and browser WASM lab. |
 | [**toolmark**](https://github.com/thulite-ai/toolmark) | `v0.2.0` | Crypto verification | Pre-LTO assembly and post-LTO binary constant-time auditor across x86-64, AArch64, and RV64 for divisions, branches, secret-indexed loads, hardware timing profiles, and byte-level wipe maps. |
-| [**subreap**](https://github.com/thulite-ai/subreap) | `v0.1.0` | Process confinement | Linux `PR_SET_CHILD_SUBREAPER` + delegated cgroup v2 harness catching leaked descendants after stdio closes, with held-resource forensics and HTML deadlock autopsy graphs. |
+| [**subreap**](https://github.com/thulite-ai/subreap) | `v0.1.1` | Process confinement | Linux `PR_SET_CHILD_SUBREAPER` + delegated cgroup v2 harness catching leaked descendants after stdio closes, with held-resource forensics and HTML deadlock autopsy graphs. |
 | [**skiptrace**](https://github.com/thulite-ai/skiptrace) | `v0.1.0` | CI auditing | `strace`-backed auditor for GitHub Actions and `dorny/paths-filter` rules, catching missed triggers, `ENOENT` ghost build inputs, and repo blind spots. |
 
 ## Install Agent Skills (One Command)
