@@ -8,7 +8,7 @@ Zero-dependency, fail-closed Rust systems and AI-security tools, built in Canada
 
 | Project | Version | Focus | Summary |
 |---|---|---|---|
-| [**slipstone**](https://github.com/thulite-ai/slipstone) | `v0.5.0` | GPU inference | Zero-dependency Rust GPU inference engine for NVIDIA CUDA and Apple Metal 4 with hand-written PTX/MSL kernels and deterministic tracing. |
+| [**slipstone**](https://github.com/thulite-ai/slipstone) | `v0.8.0` | GPU inference | Zero-dependency Rust GPU inference engine for NVIDIA CUDA and Apple Metal 4 with hand-written PTX/MSL kernels and deterministic tracing. |
 | [**redeye**](https://github.com/thulite-ai/redeye) | `v0.2.1` | AI firewall | Local zero-dependency firewall for MCP servers, coding-agent hooks (Claude Code, Codex, Cursor), and CLI pipes, with Apache-2.0 Q8 encoders on [Hugging Face](https://huggingface.co/thulite) and BLAKE3 hash-chained audits. |
 | [**scopedrift**](https://github.com/thulite-ai/scopedrift) | `v0.1.0` | MCP & A2A verification | Deterministic MCP 2026-07-28 and A2A Agent Card diff engine, allow-list widening witnesses, monotonic attenuation checker, live stdio/HTTP probe, OpenSSH lockfiles, and browser WASM lab. |
 | [**toolmark**](https://github.com/thulite-ai/toolmark) | `v0.2.0` | Crypto verification | Pre-LTO assembly and post-LTO binary constant-time auditor across x86-64, AArch64, and RV64 for divisions, branches, secret-indexed loads, hardware timing profiles, and byte-level wipe maps. |
